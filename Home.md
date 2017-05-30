@@ -14,7 +14,8 @@ shift.JSON - Analagous to package.js
                    { "name": "c1", "type": "range", "floor" : 12.0, "ceiling":  18.0, "step": 0.5 } ,
                 } ,
   "environments" : { "production", "staging", "qa.1" }, 
-  "main" : "37363985-5b94-4781-9433-a009a94c9b7c",  //  (optional) script to execute. default is "shift.js" in the same folder.
+  "manifest" : "asdf",  //  (optional) design entrypoint. default is "manifest" in the same folder.
+  "plan" : "qwerty",  //  (optional) script to execute when building. default is "plan.js" in the same folder.
   "version" : "0.0.1",
   "license" : "GPL",
   "author" : { "name" : "Albert E.", "email", "smartypants@heaven.abo.ve", "id" , "<shiftID>" }, // not used for lookups, just descriptive
@@ -23,3 +24,4 @@ shift.JSON - Analagous to package.js
   "engine" : "fusion360"
 }
 ```
+
